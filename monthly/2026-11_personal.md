@@ -1,12 +1,12 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment) – November 2026
 
-_Updated 2026-11-27 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2026-11-30 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 [← All results](../Result_upstox_personal.md)
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> **15 day(s) 2026-11-02 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 3 live day(s) 2026-11-25 → 2026-11-27.
+> **15 day(s) 2026-11-02 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 4 live day(s) 2026-11-25 → 2026-11-30.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -18,17 +18,17 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 |---|---|---|---|---|---|
 | OK · stocks | 1 | 1 | 0 | -0.17 | -216 |
 | OK · options | 1 | 0 | - | - | - |
-| CAUTION · stocks | 0 | 0 | - | - | - |
-| CAUTION · options | 0 | 0 | - | - | - |
+| CAUTION · stocks | 1 | 0 | - | - | - |
+| CAUTION · options | 1 | 2 | 50 | -0.26 | -2,494 |
 
 ## November 2026 per segment
 
-**18 trading day(s)** · 2026-11-02 → 2026-11-27
+**19 trading day(s)** · 2026-11-02 → 2026-11-30
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Stocks | 12 | 19 | 3 | 1 | 15 | 53 | 8 / 4 | 3,195 | 3.2 | 266 | 1,680 | -1,207 | -1,423 |
-| Options | 13 | 26 | 9 | 11 | 6 | 54 | 8 / 5 | 45,208 | 45.2 | 3,478 | 17,808 | -6,570 | -7,953 |
+| Options | 14 | 28 | 9 | 12 | 7 | 54 | 8 / 6 | 42,714 | 42.7 | 3,051 | 17,808 | -6,570 | -8,346 |
 
 _Days traded = days the segment had at least one pick. Return on capital = total P&L ÷ ₹100,000. Max drawdown = deepest fall of the running P&L from its high. Win % counts filled picks, after charges. Option P&L uses the contract's real Upstox premium (~ = Black-Scholes estimate where no real price exists); target/stop verdicts use exact spot prices._
 
@@ -36,6 +36,7 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2026-11-30 | BULLISH | - | -2,494 (42,714) |
 | 2026-11-27 | BULLISH | -216 (3,195) | - |
 | 2026-11-26 | BULLISH | -1,207 (3,411) | -5,852 (45,208) |
 | 2026-11-25 | BULLISH | 30 (4,619) | 17,808 (51,060) |
@@ -56,6 +57,19 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 | 2026-11-02 (replay) | BULLISH | 378 (378) | 3,356 (3,356) |
 
 ## Daily picks
+
+### 2026-11-30 · market BULLISH
+
+**Options**
+
+| Option | Signal | Votes | Buy at (premium) | Filled at | Premium stop | Premium target | Exit premium | Spot entry | Spot stop | Spot target | Result | R | P&L ₹ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| TMPV 29Dec 260 CE | 10:05 | 5/5 | 11.3 | 11.2 | 10.2 | 13.7 | 12.2 | 261.60 | 259.55 | 265.70 | ➖ NEITHER - closed 15:15 at +0.49R | 0.49 | 1,510 |
+| SHRIRAMFIN 29Dec 940 CE | 10:05 | 5/5 | 41.0 | 41.0 | 36.1 | 51.7 | 36.3 | 944.55 | 935.57 | 962.51 | ❌ NO - hit STOP LOSS at 12:16 | -1.00 | -4,004 |
+
+_Options: Buy at = the premium in the pick, Filled at / Exit = the contract's real Upstox price at entry and exit (P&L uses these). Values marked ~ are Black-Scholes estimates (no real price available, e.g. picks made before 27 Nov 2026). Target/stop hits are judged on the exact spot price._
+
+[full review](../output_upstox_personal/2026-11-30/review.md)
 
 ### 2026-11-27 · market BULLISH
 
