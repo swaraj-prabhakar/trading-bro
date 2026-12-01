@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "status": "final",
+  "files": [
+    "conditions.json",
+    "options_1010.json",
+    "stocks_1010.json"
+  ],
+  "summary": [
+    {
+      "group": "stocks",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "options",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "ALL (first per symbol)",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "ALL saved predictions",
+      "picks": 0,
+      "not_filled": 0
+    }
+  ],
+  "by_votes": [],
+  "predictions": []
+}
