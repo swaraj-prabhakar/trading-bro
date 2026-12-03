@@ -1,14 +1,14 @@
 # TradingBro – today's picks (Upstox data)
 
-**2026-12-02** · scan at 09:45 IST · market **BEARISH** · capital ₹100,000 per pick · status as of **final 15:40**
+**2026-12-03** · scan at 09:45 IST · market **BULLISH** · capital ₹100,000 per pick
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
-**Market conditions (trial): ✅ OK** – India VIX -10.9% in 5 days, 66% of NIFTY 50 stocks on the trade's side of VWAP.
+**Market conditions (trial): ⚠️ CAUTION** – only 16% of NIFTY 50 stocks are on the trade's side of VWAP. In the 1-year study such days were weak for these picks – consider **half size**. The picks themselves are unchanged.
 
 ## Stocks (0)
 
-No picks. Market trend blocks buy-first trades today.
+No picks.
 
 ## Options (0)
 
