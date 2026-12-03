@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "status": "PROVISIONAL at 13:40 - open trades marked to market",
+  "files": [
+    "conditions.json",
+    "options_0945.json",
+    "stocks_0945.json"
+  ],
+  "summary": [
+    {
+      "group": "stocks",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "options",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "ALL (first per symbol)",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "ALL saved predictions",
+      "picks": 0,
+      "not_filled": 0
+    }
+  ],
+  "by_votes": [],
+  "predictions": []
+}
