@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data)
 
-**2026-12-03** · scan at 09:45 IST · market **BULLISH** · capital ₹100,000 per pick · status as of **mid-day 13:30**
+**2026-12-03** · scan at 09:45 IST · market **BULLISH** · capital ₹100,000 per pick · status as of **final 15:40**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 

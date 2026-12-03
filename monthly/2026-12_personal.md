@@ -1,12 +1,12 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment) – December 2026
 
-_Updated 2026-12-02 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2026-12-03 15:38 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 [← All results](../Result_upstox_personal.md)
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> 2 live day(s) 2026-12-01 → 2026-12-02.
+> 3 live day(s) 2026-12-01 → 2026-12-03.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -18,12 +18,12 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 |---|---|---|---|---|---|
 | OK · stocks | 1 | 0 | - | - | - |
 | OK · options | 1 | 0 | - | - | - |
-| CAUTION · stocks | 1 | 0 | - | - | - |
-| CAUTION · options | 1 | 0 | - | - | - |
+| CAUTION · stocks | 2 | 0 | - | - | - |
+| CAUTION · options | 2 | 0 | - | - | - |
 
 ## December 2026 per segment
 
-**2 trading day(s)** · 2026-12-01 → 2026-12-02
+**3 trading day(s)** · 2026-12-01 → 2026-12-03
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -36,10 +36,16 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2026-12-03 | BULLISH | - | - |
 | 2026-12-02 | BEARISH | - | - |
 | 2026-12-01 | BULLISH | - | - |
 
 ## Daily picks
+
+### 2026-12-03 · market BULLISH
+
+No picks this day.
+[full review](../output_upstox_personal/2026-12-03/review.md)
 
 ### 2026-12-02 · market BEARISH
 
