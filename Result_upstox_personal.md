@@ -1,10 +1,10 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment)
 
-_Updated 2026-12-03 15:38 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2026-12-04 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 7 live day(s) 2026-11-25 → 2026-12-03.
+> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 8 live day(s) 2026-11-25 → 2026-12-04.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -12,7 +12,7 @@ Each segment below is a separate account: read the row for the segment you trade
 
 | Month | Days | Stocks P&L ₹ | Stocks return % | Options P&L ₹ | Options return % | Details |
 |---|---|---|---|---|---|---|
-| December 2026 | 3 | 0 | 0.0 | 0 | 0.0 | [2026-12](monthly/2026-12_personal.md) |
+| December 2026 | 4 | 0 | 0.0 | 0 | 0.0 | [2026-12](monthly/2026-12_personal.md) |
 | November 2026 | 19 | 3,195 | 3.2 | 42,714 | 42.7 | [2026-11](monthly/2026-11_personal.md) |
 | October 2026 | 20 | -121 | -0.1 | 22,682 | 22.7 | [2026-10](monthly/2026-10_personal.md) |
 | September 2026 | 21 | -620 | -0.6 | 3,298 | 3.3 | [2026-09](monthly/2026-09_personal.md) |
@@ -23,14 +23,14 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 
 | Verdict · segment | Days | Picks | Win % | Avg R | Total P&L ₹ |
 |---|---|---|---|---|---|
-| OK · stocks | 2 | 1 | 0 | -0.17 | -216 |
-| OK · options | 2 | 0 | - | - | - |
+| OK · stocks | 3 | 1 | 0 | -0.17 | -216 |
+| OK · options | 3 | 0 | - | - | - |
 | CAUTION · stocks | 3 | 0 | - | - | - |
 | CAUTION · options | 3 | 2 | 50 | -0.26 | -2,494 |
 
 ## Per segment
 
-**63 trading day(s)** · 2026-09-01 → 2026-12-03
+**64 trading day(s)** · 2026-09-01 → 2026-12-04
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -43,6 +43,7 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2026-12-04 | SIDEWAYS | - | - |
 | 2026-12-03 | BULLISH | - | - |
 | 2026-12-02 | BEARISH | - | - |
 | 2026-12-01 | BULLISH | - | - |
@@ -108,6 +109,11 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 | 2026-09-01 (replay) | BEARISH | - | -2,460 (-2,460) |
 
 ## Daily picks
+
+### 2026-12-04 · market SIDEWAYS
+
+No picks this day.
+[full review](output_upstox_personal/2026-12-04/review.md)
 
 ### 2026-12-03 · market BULLISH
 
