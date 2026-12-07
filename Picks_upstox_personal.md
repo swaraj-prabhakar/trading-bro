@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data) – personal (2 picks per segment)
 
-**2026-12-07** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment
+**2026-12-07** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **mid-day 13:30**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
@@ -8,10 +8,10 @@ How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry
 
 ## Stocks (2)
 
-| Stock | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
-|---|---|---|---|---|---|---|---|---|---|
-| DRREDDY | BUY | 1,422.10 | 1,392.10 | 1,482.10 | 33 | ₹1,040 | ₹1,930 | 2.5× | [Open in Upstox](https://upstox.com/stocks/dr-reddy-s-laboratories-share-price/) |
-| TECHM | BUY | 951.30 | 917.00 | 1,019.90 | 29 | ₹1,024 | ₹1,960 | 2.1× | [Open in Upstox](https://upstox.com/stocks/tech-mahindra-limited-share-price/) |
+| Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DRREDDY | PENDING - open, now +0.13R | BUY | 1,422.10 | 1,392.10 | 1,482.10 | 33 | ₹1,040 | ₹1,930 | 2.5× | [Open in Upstox](https://upstox.com/stocks/dr-reddy-s-laboratories-share-price/) |
+| TECHM | PENDING - open, now +0.26R | BUY | 951.30 | 917.00 | 1,019.90 | 29 | ₹1,024 | ₹1,960 | 2.1× | [Open in Upstox](https://upstox.com/stocks/tech-mahindra-limited-share-price/) |
 
 ## Options (0)
 
