@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data) – personal (2 picks per segment)
 
-**2026-12-08** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **mid-day 13:30**
+**2026-12-08** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **final 15:40**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
@@ -10,7 +10,7 @@ How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry
 
 | Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
 |---|---|---|---|---|---|---|---|---|---|---|
-| INFY | PENDING - open, now +0.87R | BUY | 1,227.30 | 1,200.40 | 1,281.10 | 37 | ₹1,043 | ₹1,942 | 1.7× | [Open in Upstox](https://upstox.com/stocks/infosys-limited-share-price/) |
+| INFY | ➖ NEITHER - closed 15:15 at +0.42R | BUY | 1,227.30 | 1,200.40 | 1,281.10 | 37 | ₹1,043 | ₹1,942 | 1.7× | [Open in Upstox](https://upstox.com/stocks/infosys-limited-share-price/) |
 
 ## Options (2)
 
