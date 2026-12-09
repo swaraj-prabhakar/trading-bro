@@ -1,8 +1,8 @@
 # TradingBro – intraday prediction results (Upstox data)
 
-_Updated 2026-12-08 15:40 IST · scans at 10:10 IST, final review after 15:35 IST (Mon–Fri) · capital ₹100,000 per pick._
+_Updated 2026-12-09 15:40 IST · scans at 10:10 IST, final review after 15:35 IST (Mon–Fri) · capital ₹100,000 per pick._
 
-> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 10 live day(s) 2026-11-25 → 2026-12-08.
+> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 11 live day(s) 2026-11-25 → 2026-12-09.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -10,7 +10,7 @@ _Updated 2026-12-08 15:40 IST · scans at 10:10 IST, final review after 15:35 IS
 
 | Month | Days | Picks | Win % | Avg R | Profit factor | Total P&L ₹ | Details |
 |---|---|---|---|---|---|---|---|
-| December 2026 | 6 | 16 | 50 | 0.00 | 0.82 | -2,667 | [2026-12](monthly/2026-12.md) |
+| December 2026 | 7 | 18 | 56 | 0.03 | 0.88 | -1,842 | [2026-12](monthly/2026-12.md) |
 | November 2026 | 19 | 141 | 54 | 0.25 | 1.53 | 86,739 | [2026-11](monthly/2026-11.md) |
 | October 2026 | 20 | 77 | 64 | 0.48 | 3.97 | 89,484 | [2026-10](monthly/2026-10.md) |
 | September 2026 | 21 | 48 | 48 | 0.10 | 1.27 | 10,172 | [2026-09](monthly/2026-09.md) |
@@ -23,24 +23,24 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 |---|---|---|---|---|---|
 | OK · stocks | 5 | 7 | 71 | 0.28 | 3,317 |
 | OK · options | 5 | 10 | 25 | -0.26 | -6,401 |
-| CAUTION · stocks | 3 | 0 | - | - | - |
-| CAUTION · options | 3 | 4 | 75 | 0.64 | 5,424 |
+| CAUTION · stocks | 4 | 2 | 100 | 0.24 | 826 |
+| CAUTION · options | 4 | 4 | 75 | 0.64 | 5,424 |
 
 ## Overall summary
 
-**66 trading day(s)** · 2026-09-01 → 2026-12-08 · 282 picks · 280 filled
+**67 trading day(s)** · 2026-09-01 → 2026-12-09 · 284 picks · 282 filled
 
 | Group | Picks | Not filled | ✅ Target | ❌ Stop | ➖ 15:15 close | Win % | Avg R | Profit factor | Total P&L ₹ |
 |---|---|---|---|---|---|---|---|---|---|
-| All picks | 282 | 2 | 54 | 82 | 144 | 55 | 0.28 | 1.74 | 183,728 |
-| Stocks | 75 | 0 | 3 | 4 | 68 | 60 | 0.16 | 1.60 | 13,381 |
+| All picks | 284 | 2 | 54 | 82 | 146 | 56 | 0.28 | 1.74 | 184,554 |
+| Stocks | 77 | 0 | 3 | 4 | 70 | 61 | 0.16 | 1.64 | 14,206 |
 | Options | 207 | 2 | 51 | 78 | 76 | 54 | 0.32 | 1.75 | 170,347 |
 
 **By strategy agreement**
 
 | Group | Picks | Not filled | ✅ Target | ❌ Stop | ➖ 15:15 close | Win % | Avg R | Profit factor | Total P&L ₹ |
 |---|---|---|---|---|---|---|---|---|---|
-| Votes ORB-30 + RVOL | 75 | 0 | 3 | 4 | 68 | 60 | 0.16 | 1.60 | 13,381 |
+| Votes ORB-30 + RVOL | 77 | 0 | 3 | 4 | 70 | 61 | 0.16 | 1.64 | 14,206 |
 | Votes 5/5 | 191 | 2 | 45 | 73 | 71 | 53 | 0.29 | 1.73 | 153,250 |
 | Votes 4/5 | 11 | 0 | 3 | 4 | 4 | 64 | 0.56 | 1.62 | 7,344 |
 | Votes 3/5 | 5 | 0 | 3 | 1 | 1 | 60 | 0.98 | 4.25 | 9,753 |
@@ -50,11 +50,24 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 | Group | Picks | Not filled | ✅ Target | ❌ Stop | ➖ 15:15 close | Win % | Avg R | Profit factor | Total P&L ₹ |
 |---|---|---|---|---|---|---|---|---|---|
 | BEARISH | 81 | 0 | 25 | 24 | 32 | 58 | 0.50 | 2.93 | 99,675 |
-| BULLISH | 201 | 2 | 29 | 58 | 112 | 54 | 0.19 | 1.43 | 84,053 |
+| BULLISH | 203 | 2 | 29 | 58 | 114 | 55 | 0.19 | 1.43 | 84,879 |
 
 _Win % = P&L > 0 after charges (filled picks). R = result in multiples of the planned risk. Each pick is sized on the full capital, so totals are a sum of independent trades. Option P&L uses the contract's real Upstox premium (~ = Black-Scholes estimate where no real price exists); target/stop verdicts use exact spot prices. A pick is "not filled" if price never traded back to the entry before 13:30._
 
 ## Daily results
+
+### 2026-12-09 · market BULLISH
+
+2 picks · ✅ 0 target · ❌ 0 stop · ➖ 2 closed 15:15 · ⛔ 0 not filled · win 100% · avg 0.24R · P&L ₹826
+
+**Stocks**
+
+| Stock | Signal | Entry | Stop | Target | Result | R | P&L ₹ |
+|---|---|---|---|---|---|---|---|
+| ETERNAL BUY | 10:05 | 399.50 | 381.50 | 435.50 | ➖ NEITHER - closed 15:15 at +0.17R | 0.17 | 286 |
+| HCLTECH BUY | 10:05 | 1,585.20 | 1,540.20 | 1,675.20 | ➖ NEITHER - closed 15:15 at +0.31R | 0.31 | 540 |
+
+Files: [conditions.json](output_upstox/2026-12-09/conditions.json), [options_1010.json](output_upstox/2026-12-09/options_1010.json), [stocks_1010.json](output_upstox/2026-12-09/stocks_1010.json) · [full review](output_upstox/2026-12-09/review.md)
 
 ### 2026-12-08 · market BULLISH
 
