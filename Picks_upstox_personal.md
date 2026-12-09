@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data) – personal (2 picks per segment)
 
-**2026-12-09** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment
+**2026-12-09** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **mid-day 13:30**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
@@ -8,10 +8,10 @@ How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry
 
 ## Stocks (2)
 
-| Stock | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
-|---|---|---|---|---|---|---|---|---|---|
-| ETERNAL | BUY | 399.50 | 381.50 | 435.50 | 55 | ₹1,013 | ₹1,957 | 5.2× | [Open in Upstox](https://upstox.com/stocks/eternal-limited-share-price/) |
-| HCLTECH | BUY | 1,585.20 | 1,540.20 | 1,675.20 | 22 | ₹1,027 | ₹1,943 | 2.6× | [Open in Upstox](https://upstox.com/stocks/hcl-technologies-ltd-share-price/) |
+| Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ETERNAL | PENDING - open, now +0.13R | BUY | 399.50 | 381.50 | 435.50 | 55 | ₹1,013 | ₹1,957 | 5.2× | [Open in Upstox](https://upstox.com/stocks/eternal-limited-share-price/) |
+| HCLTECH | PENDING - open, now +0.12R | BUY | 1,585.20 | 1,540.20 | 1,675.20 | 22 | ₹1,027 | ₹1,943 | 2.6× | [Open in Upstox](https://upstox.com/stocks/hcl-technologies-ltd-share-price/) |
 
 ## Options (0)
 
