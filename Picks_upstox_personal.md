@@ -1,26 +1,22 @@
 # TradingBro – today's picks (Upstox data) – personal (2 picks per segment)
 
-**2026-12-08** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **final 15:40**
+**2026-12-09** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
-**Market conditions (trial): ✅ OK** – India VIX -7.4% in 5 days, 62% of NIFTY 50 stocks on the trade's side of VWAP.
+**Market conditions (trial): ⚠️ CAUTION** – only 34% of NIFTY 50 stocks are on the trade's side of VWAP. In the 1-year study such days were weak for these picks – consider **half size**. The picks themselves are unchanged.
 
-## Stocks (1)
+## Stocks (2)
 
-| Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
-|---|---|---|---|---|---|---|---|---|---|---|
-| INFY | ➖ NEITHER - closed 15:15 at +0.42R | BUY | 1,227.30 | 1,200.40 | 1,281.10 | 37 | ₹1,043 | ₹1,942 | 1.7× | [Open in Upstox](https://upstox.com/stocks/infosys-limited-share-price/) |
+| Stock | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
+|---|---|---|---|---|---|---|---|---|---|
+| ETERNAL | BUY | 399.50 | 381.50 | 435.50 | 55 | ₹1,013 | ₹1,957 | 5.2× | [Open in Upstox](https://upstox.com/stocks/eternal-limited-share-price/) |
+| HCLTECH | BUY | 1,585.20 | 1,540.20 | 1,675.20 | 22 | ₹1,027 | ₹1,943 | 2.6× | [Open in Upstox](https://upstox.com/stocks/hcl-technologies-ltd-share-price/) |
 
-## Options (2)
+## Options (0)
 
-| Option | Status | Side | Buy at (premium) | Premium stop | Premium target | Spot stop | Spot target | Lots × lot | Invest | Max loss | Max gain | Votes | Upstox |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| NIFTY 15Dec 26000 CE | ⛔ NOT FILLED - price never came back to entry | BUY | 220.4 | 190.0 | 287.3 | 25,925.3 | 26,105.3 | 1 × 65 | ₹14,329 | ₹2,059 | ₹4,266 | 5/5 | [Option chain](https://upstox.com/option-chain/nifty/) |
-| ICICIBANK 29Dec 1680 CE | ❌ NO - hit STOP LOSS at 11:50 | BUY | 31.5 | 27.7 | 39.9 | 1,668.1 | 1,690.9 | 1 × 700 | ₹22,050 | ₹2,777 | ₹5,806 | 5/5 | [Option chain](https://upstox.com/option-chain/icici-bank-ltd/) |
+No picks.
 
-Options: **Buy at** is the contract's real last traded premium on Upstox at the scan – place a **limit buy** at it (it may have moved since; check the option chain). Exit when the **spot** price reaches the spot stop or spot target; the premium stop/target show roughly where the premium will be then. A value marked ~ is an estimate (no real price was available).
-
-_3 pick(s). Each row uses 1/2 of your capital: choose ONE segment (stocks or options) and take its picks; with a single pick the rest stays unused. Option premiums are real Upstox prices at the scan time (~ = estimate). Full history: [Result_upstox_personal.md](Result_upstox_personal.md)._
+_2 pick(s). Each row uses 1/2 of your capital: choose ONE segment (stocks or options) and take its picks; with a single pick the rest stays unused. Option premiums are real Upstox prices at the scan time (~ = estimate). Full history: [Result_upstox_personal.md](Result_upstox_personal.md)._
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
