@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "decision": "10:10",
+  "verdict": "CAUTION",
+  "reasons": [
+    "only 40% of NIFTY 50 stocks are on the trade's side of VWAP"
+  ],
+  "vix_chg5": -10.248447204968958,
+  "vix_threshold": 10.908083053957254,
+  "breadth_with_trend": 0.4,
+  "market_trend": 1,
+  "features": {
+    "nifty_gap": -0.278084299599235,
+    "nifty_gap_vs_range": -0.35804611951399884,
+    "nifty_or_width": 0.6774934667521775,
+    "nifty_or_rel": 1.143581575269003,
+    "nifty_move": 0.11934579962651348,
+    "nifty_chop": 6.542204024087077,
+    "nifty_pos": 0.5099488345650938,
+    "d_ret1": 0.10796075626509083,
+    "d_ret5": 1.1427736657576792,
+    "d_ret20": 3.6682485081644067,
+    "d_ema20": 1.963297567441269,
+    "d_ema50": 5.174164026518091,
+    "d_adx": 41.40549519106044,
+    "d_rv10": 15.088654152022022,
+    "d_rv20": 15.66390980129,
+    "d_range": 0.7766717314984308,
+    "d_nr7": 1.0,
+    "vix": 14.45,
+    "vix_chg1": 0.1386001386001423,
+    "vix_chg5": -10.248447204968958,
+    "vix_minus_rv": -1.2139098012900007,
+    "br_up_open": 0.62,
+    "br_above_prev": 0.54,
+    "br_above_vwap": 0.4,
+    "br_dispersion": 0.8902035562396755,
+    "cal_weekday": 3.0,
+    "cal_expiry_day": 0.0,
+    "cal_to_expiry": 13.571428571428571,
+    "cal_results": 0.0
+  }
+}
