@@ -1,12 +1,12 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment) – December 2026
 
-_Updated 2026-12-10 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2026-12-11 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 [← All results](../Result_upstox_personal.md)
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> 8 live day(s) 2026-12-01 → 2026-12-10.
+> 9 live day(s) 2026-12-01 → 2026-12-11.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -16,14 +16,14 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 
 | Verdict · segment | Days | Picks | Win % | Avg R | Total P&L ₹ |
 |---|---|---|---|---|---|
-| OK · stocks | 4 | 3 | 100 | 0.39 | 1,045 |
-| OK · options | 4 | 2 | 0 | -1.00 | -2,934 |
+| OK · stocks | 5 | 3 | 100 | 0.39 | 1,045 |
+| OK · options | 5 | 2 | 0 | -1.00 | -2,934 |
 | CAUTION · stocks | 4 | 2 | 100 | 0.24 | 411 |
 | CAUTION · options | 4 | 0 | - | - | - |
 
 ## December 2026 per segment
 
-**8 trading day(s)** · 2026-12-01 → 2026-12-10
+**9 trading day(s)** · 2026-12-01 → 2026-12-11
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -36,6 +36,7 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2026-12-11 | BULLISH | - | - |
 | 2026-12-10 | BULLISH | - | - |
 | 2026-12-09 | BULLISH | 411 (1,455) | - |
 | 2026-12-08 | BULLISH | 366 (1,045) | -2,934 (-2,934) |
@@ -46,6 +47,11 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 | 2026-12-01 | BULLISH | - | - |
 
 ## Daily picks
+
+### 2026-12-11 · market BULLISH
+
+No picks this day.
+[full review](../output_upstox_personal/2026-12-11/review.md)
 
 ### 2026-12-10 · market BULLISH
 

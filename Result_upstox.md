@@ -1,8 +1,8 @@
 # TradingBro – intraday prediction results (Upstox data)
 
-_Updated 2026-12-10 15:40 IST · scans at 10:10 IST, final review after 15:35 IST (Mon–Fri) · capital ₹100,000 per pick._
+_Updated 2026-12-11 15:40 IST · scans at 10:10 IST, final review after 15:35 IST (Mon–Fri) · capital ₹100,000 per pick._
 
-> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 12 live day(s) 2026-11-25 → 2026-12-10.
+> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 13 live day(s) 2026-11-25 → 2026-12-11.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -10,7 +10,7 @@ _Updated 2026-12-10 15:40 IST · scans at 10:10 IST, final review after 15:35 IS
 
 | Month | Days | Picks | Win % | Avg R | Profit factor | Total P&L ₹ | Details |
 |---|---|---|---|---|---|---|---|
-| December 2026 | 8 | 18 | 56 | 0.03 | 0.88 | -1,842 | [2026-12](monthly/2026-12.md) |
+| December 2026 | 9 | 18 | 56 | 0.03 | 0.88 | -1,842 | [2026-12](monthly/2026-12.md) |
 | November 2026 | 19 | 141 | 54 | 0.25 | 1.53 | 86,739 | [2026-11](monthly/2026-11.md) |
 | October 2026 | 20 | 77 | 64 | 0.48 | 3.97 | 89,484 | [2026-10](monthly/2026-10.md) |
 | September 2026 | 21 | 48 | 48 | 0.10 | 1.27 | 10,172 | [2026-09](monthly/2026-09.md) |
@@ -21,14 +21,14 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 
 | Verdict · segment | Days | Picks | Win % | Avg R | Total P&L ₹ |
 |---|---|---|---|---|---|
-| OK · stocks | 5 | 7 | 71 | 0.28 | 3,317 |
-| OK · options | 5 | 10 | 25 | -0.26 | -6,401 |
+| OK · stocks | 6 | 7 | 71 | 0.28 | 3,317 |
+| OK · options | 6 | 10 | 25 | -0.26 | -6,401 |
 | CAUTION · stocks | 5 | 2 | 100 | 0.24 | 826 |
 | CAUTION · options | 5 | 4 | 75 | 0.64 | 5,424 |
 
 ## Overall summary
 
-**68 trading day(s)** · 2026-09-01 → 2026-12-10 · 284 picks · 282 filled
+**69 trading day(s)** · 2026-09-01 → 2026-12-11 · 284 picks · 282 filled
 
 | Group | Picks | Not filled | ✅ Target | ❌ Stop | ➖ 15:15 close | Win % | Avg R | Profit factor | Total P&L ₹ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -55,6 +55,13 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 _Win % = P&L > 0 after charges (filled picks). R = result in multiples of the planned risk. Each pick is sized on the full capital, so totals are a sum of independent trades. Option P&L uses the contract's real Upstox premium (~ = Black-Scholes estimate where no real price exists); target/stop verdicts use exact spot prices. A pick is "not filled" if price never traded back to the entry before 13:30._
 
 ## Daily results
+
+### 2026-12-11 · market BULLISH
+
+0 picks · ✅ 0 target · ❌ 0 stop · ➖ 0 closed 15:15 · ⛔ 0 not filled · win -% · avg -R · P&L ₹-
+
+No picks this day.
+Files: [conditions.json](output_upstox/2026-12-11/conditions.json), [options_0955.json](output_upstox/2026-12-11/options_0955.json), [stocks_0955.json](output_upstox/2026-12-11/stocks_0955.json) · [full review](output_upstox/2026-12-11/review.md)
 
 ### 2026-12-10 · market BULLISH
 
