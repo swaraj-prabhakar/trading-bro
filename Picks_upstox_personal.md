@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data) – personal (2 picks per segment)
 
-**2026-12-18** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **mid-day 13:30**
+**2026-12-18** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 → ₹50,000 per pick, trade ONE segment · status as of **final 15:40**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
@@ -10,7 +10,7 @@ How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry
 
 | Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
 |---|---|---|---|---|---|---|---|---|---|---|
-| SUNPHARMA | PENDING - open, now +1.36R | BUY | 2,109.20 | 2,069.00 | 2,189.60 | 23 | ₹976 | ₹1,798 | 2.2× | [Open in Upstox](https://upstox.com/stocks/sun-pharmaceutical-ind-l-share-price/) |
+| SUNPHARMA | ➖ NEITHER - closed 15:15 at +1.43R | BUY | 2,109.20 | 2,069.00 | 2,189.60 | 23 | ₹976 | ₹1,798 | 2.2× | [Open in Upstox](https://upstox.com/stocks/sun-pharmaceutical-ind-l-share-price/) |
 
 ## Options (2)
 
