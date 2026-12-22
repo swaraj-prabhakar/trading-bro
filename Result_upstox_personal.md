@@ -1,10 +1,10 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment)
 
-_Updated 2026-12-21 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2026-12-22 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 19 live day(s) 2026-11-25 → 2026-12-21.
+> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 20 live day(s) 2026-11-25 → 2026-12-22.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -12,7 +12,7 @@ Each segment below is a separate account: read the row for the segment you trade
 
 | Month | Days | Stocks P&L ₹ | Stocks return % | Options P&L ₹ | Options return % | Details |
 |---|---|---|---|---|---|---|
-| December 2026 | 15 | 2,726 | 2.7 | -7,944 | -7.9 | [2026-12](monthly/2026-12_personal.md) |
+| December 2026 | 16 | 2,726 | 2.7 | -804 | -0.8 | [2026-12](monthly/2026-12_personal.md) |
 | November 2026 | 19 | 3,195 | 3.2 | 42,714 | 42.7 | [2026-11](monthly/2026-11_personal.md) |
 | October 2026 | 20 | -121 | -0.1 | 22,682 | 22.7 | [2026-10](monthly/2026-10_personal.md) |
 | September 2026 | 21 | -620 | -0.6 | 3,298 | 3.3 | [2026-09](monthly/2026-09_personal.md) |
@@ -23,19 +23,19 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 
 | Verdict · segment | Days | Picks | Win % | Avg R | Total P&L ₹ |
 |---|---|---|---|---|---|
-| OK · stocks | 11 | 5 | 80 | 0.49 | 2,100 |
-| OK · options | 11 | 4 | 0 | -1.00 | -7,944 |
+| OK · stocks | 12 | 5 | 80 | 0.49 | 2,100 |
+| OK · options | 12 | 6 | 40 | 0.20 | -804 |
 | CAUTION · stocks | 6 | 2 | 100 | 0.24 | 411 |
 | CAUTION · options | 6 | 2 | 50 | -0.26 | -2,494 |
 
 ## Per segment
 
-**75 trading day(s)** · 2026-09-01 → 2026-12-21
+**76 trading day(s)** · 2026-09-01 → 2026-12-22
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Stocks | 27 | 45 | 3 | 2 | 40 | 60 | 18 / 9 | 5,181 | 5.2 | 192 | 1,680 | -1,207 | -1,642 |
-| Options | 35 | 66 | 17 | 30 | 18 | 46 | 18 / 17 | 60,749 | 60.7 | 1,736 | 17,808 | -6,570 | -16,290 |
+| Options | 36 | 68 | 19 | 30 | 18 | 48 | 19 / 17 | 67,889 | 67.9 | 1,886 | 17,808 | -6,570 | -16,290 |
 
 _Days traded = days the segment had at least one pick. Return on capital = total P&L ÷ ₹100,000. Max drawdown = deepest fall of the running P&L from its high. Win % counts filled picks, after charges. Option P&L uses the contract's real Upstox premium (~ = Black-Scholes estimate where no real price exists); target/stop verdicts use exact spot prices._
 
@@ -43,6 +43,7 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2026-12-22 | BEARISH | - | 7,140 (67,889) |
 | 2026-12-21 | BEARISH | - | - |
 | 2026-12-18 | BULLISH | 1,271 (5,181) | -5,010 (60,749) |
 | 2026-12-17 | BEARISH | - | - |
@@ -120,6 +121,19 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 | 2026-09-01 (replay) | BEARISH | - | -2,460 (-2,460) |
 
 ## Daily picks
+
+### 2026-12-22 · market BEARISH
+
+**Options**
+
+| Option | Signal | Votes | Buy at (premium) | Filled at | Premium stop | Premium target | Exit premium | Spot entry | Spot stop | Spot target | Result | R | P&L ₹ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BAJAJFINSV 29Dec 1820 PE | 10:05 | 5/5 | 16.2 | 15.8 | 12.6 | 25.3 | 24.8 | 1,824.00 | 1,832.86 | 1,806.28 | ✅ YES - reached TARGET at 13:13 | 2.00 | 2,641 |
+| NIFTY 29Dec 25450 PE | 10:10 | 5/5 | 151.4 | 151.4 | 120.8 | 225.0 | 221.7 | 25,431.90 | 25,499.18 | 25,297.33 | ✅ YES - reached TARGET at 12:33 | 2.00 | 4,499 |
+
+_Options: Buy at = the premium in the pick, Filled at / Exit = the contract's real Upstox price at entry and exit (P&L uses these). Values marked ~ are Black-Scholes estimates (no real price available, e.g. picks made before 27 Nov 2026). Target/stop hits are judged on the exact spot price._
+
+[full review](output_upstox_personal/2026-12-22/review.md)
 
 ### 2026-12-21 · market BEARISH
 
