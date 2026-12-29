@@ -1,6 +1,6 @@
 # TradingBro – today's picks (Upstox data)
 
-**2026-12-29** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 per pick · status as of **mid-day 13:30**
+**2026-12-29** · scan at 10:10 IST · market **BULLISH** · capital ₹100,000 per pick · status as of **final 15:40**
 
 How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry & strike, Buy the CE/PE. Place the stop-loss right after the buy fills; square off by 15:15. Options: exit on the **spot** stop/target.
 
@@ -10,7 +10,7 @@ How to trade: tap **Open in Upstox** → stocks: Buy · options: pick the expiry
 
 | Stock | Status | Side | Buy at | Stop | Target | Qty | Max loss | Max gain | RVOL | Upstox |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ITC | PENDING - open, now -0.39R | BUY | 298.55 | 294.55 | 306.55 | 334 | ₹1,418 | ₹2,590 | 1.7× | [Open in Upstox](https://upstox.com/stocks/itc-ltd-share-price/) |
+| ITC | ➖ NEITHER - closed 15:15 at -0.09R | BUY | 298.55 | 294.55 | 306.55 | 334 | ₹1,418 | ₹2,590 | 1.7× | [Open in Upstox](https://upstox.com/stocks/itc-ltd-share-price/) |
 
 ## Options (0)
 
