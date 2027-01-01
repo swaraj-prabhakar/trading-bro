@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "status": "final",
+  "files": [
+    "conditions.json",
+    "options_1010.json",
+    "stocks_1010.json"
+  ],
+  "summary": [
+    {
+      "group": "stocks",
+      "picks": 1,
+      "not_filled": 0,
+      "filled": 1,
+      "targets": 1,
+      "stops": 0,
+      "sqoff": 0,
+      "open": 0,
+      "win_pct": 100.0,
+      "dir_pct": 100.0,
+      "avg_r": 2.0,
+      "total_pnl": 2339.61311968,
+      "pf": Infinity
+    },
+    {
+      "group": "options",
+      "picks": 0,
+      "not_filled": 0
+    },
+    {
+      "group": "ALL (first per symbol)",
+      "picks": 1,
+      "not_filled": 0,
+      "filled": 1,
+      "targets": 1,
+      "stops": 0,
+      "sqoff": 0,
+      "open": 0,
+      "win_pct": 100.0,
+      "dir_pct": 100.0,
+      "avg_r": 2.0,
+      "total_pnl": 2339.61311968,
+      "pf": Infinity
+    },
+    {
+      "group": "ALL saved predictions",
+      "picks": 1,
+      "not_filled": 0,
+      "filled": 1,
+      "targets": 1,
+      "stops": 0,
+      "sqoff": 0,
+      "open": 0,
+      "win_pct": 100.0,
+      "dir_pct": 100.0,
+      "avg_r": 2.0,
+      "total_pnl": 2339.61311968,
+      "pf": Infinity
+    }
+  ],
+  "by_votes": [
+    {
+      "group": "votes ORB-30 + RVOL",
+      "picks": 1,
+      "not_filled": 0,
+      "filled": 1,
+      "targets": 1,
+      "stops": 0,
+      "sqoff": 0,
+      "open": 0,
+      "win_pct": 100.0,
+      "dir_pct": 100.0,
+      "avg_r": 2.0,
+      "total_pnl": 2339.61311968,
+      "pf": Infinity
+    }
+  ],
+  "predictions": [
+    {
+      "kind": "stocks",
+      "source": "stocks_1010.json",
+      "symbol": "EICHERMOT",
+      "signal_ts": "2027-01-01 10:05:00+05:30",
+      "votes": "ORB-30 + RVOL",
+      "qty": 11,
+      "charges": 80.38688031999999,
+      "max_gain": 2339.61311968,
+      "max_loss": 1290.38688032,
+      "direction": 1,
+      "entry": 8560.0,
+      "stop": 8450.0,
+      "target": 8780.0,
+      "label": "EICHERMOT BUY",
+      "valid_until": null,
+      "outcome": "target",
+      "exit_time": "2027-01-01 11:43:00+05:30",
+      "exit": 8780.0,
+      "interval": "1m",
+      "move_pct": 2.570093457943925,
+      "r": 2.0,
+      "pnl": 2339.61311968,
+      "direction_right": true,
+      "win": true,
+      "best_r": 2.327272727272727,
+      "worst_r": -0.43636363636363634,
+      "fill_time": "2027-01-01 10:10:00+05:30",
+      "verdict": "YES - reached TARGET at 11:43",
+      "at": "10:05",
+      "exit_at": "11:43",
+      "fill_at": "10:10"
+    }
+  ]
+}

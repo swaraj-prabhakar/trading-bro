@@ -1,10 +1,10 @@
 # TradingBro – personal P&L (Upstox data) – personal (2 picks per segment)
 
-_Updated 2026-12-31 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
+_Updated 2027-01-01 15:40 IST · capital ₹100,000 put into **one segment only**, split between its top 2 picks (₹50,000 each) from the 10:10 scan._
 
 Each segment below is a separate account: read the row for the segment you trade. The segments are **not** added together.
 
-> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 26 live day(s) 2026-11-25 → 2026-12-31.
+> **56 day(s) 2026-09-01 → 2026-11-23 are a BACKTEST REPLAY**: the agent's rules replayed on past Upstox data at 10:05 (one scan a day, graded on 5-minute bars), not trades it made live. Options on contracts that have since expired use Black-Scholes premium estimates (marked ~). 27 live day(s) 2026-11-25 → 2027-01-01.
 
 > Educational tool, not investment advice. Backtests on ~60 days of data do not guarantee future results. Intraday F&O trading is high-risk; most retail traders lose money.
 
@@ -12,6 +12,7 @@ Each segment below is a separate account: read the row for the segment you trade
 
 | Month | Days | Stocks P&L ₹ | Stocks return % | Options P&L ₹ | Options return % | Details |
 |---|---|---|---|---|---|---|
+| January 2027 | 1 | 1,055 | 1.1 | 0 | 0.0 | [2027-01](monthly/2027-01_personal.md) |
 | December 2026 | 22 | 1,596 | 1.6 | -3,757 | -3.8 | [2026-12](monthly/2026-12_personal.md) |
 | November 2026 | 19 | 3,195 | 3.2 | 42,714 | 42.7 | [2026-11](monthly/2026-11_personal.md) |
 | October 2026 | 20 | -121 | -0.1 | 22,682 | 22.7 | [2026-10](monthly/2026-10_personal.md) |
@@ -23,18 +24,18 @@ A shadow-mode flag shown on the Picks page since 27 Nov 2026 (it changes no pick
 
 | Verdict · segment | Days | Picks | Win % | Avg R | Total P&L ₹ |
 |---|---|---|---|---|---|
-| OK · stocks | 17 | 7 | 57 | 0.19 | 970 |
-| OK · options | 17 | 10 | 33 | -0.06 | -3,757 |
+| OK · stocks | 18 | 8 | 62 | 0.42 | 2,024 |
+| OK · options | 18 | 10 | 33 | -0.06 | -3,757 |
 | CAUTION · stocks | 7 | 2 | 100 | 0.24 | 411 |
 | CAUTION · options | 7 | 2 | 50 | -0.26 | -2,494 |
 
 ## Per segment
 
-**82 trading day(s)** · 2026-09-01 → 2026-12-31
+**83 trading day(s)** · 2026-09-01 → 2027-01-01
 
 | Segment | Days traded | Picks | ✅ Target | ❌ Stop | ➖ 15:15 | Win % | Up / down days | Total P&L ₹ | Return on capital % | Avg / traded day ₹ | Best day ₹ | Worst day ₹ | Max drawdown ₹ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Stocks | 29 | 47 | 3 | 3 | 41 | 57 | 18 / 11 | 4,051 | 4.1 | 140 | 1,680 | -1,207 | -1,642 |
+| Stocks | 30 | 48 | 4 | 3 | 41 | 58 | 19 / 11 | 5,105 | 5.1 | 170 | 1,680 | -1,207 | -1,642 |
 | Options | 38 | 72 | 19 | 33 | 19 | 46 | 19 / 19 | 64,937 | 64.9 | 1,709 | 17,808 | -6,570 | -16,290 |
 
 _Days traded = days the segment had at least one pick. Return on capital = total P&L ÷ ₹100,000. Max drawdown = deepest fall of the running P&L from its high. Win % counts filled picks, after charges. Option P&L uses the contract's real Upstox premium (~ = Black-Scholes estimate where no real price exists); target/stop verdicts use exact spot prices._
@@ -43,6 +44,7 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 
 | Date | Market | Stocks | Options |
 |---|---|---|---|
+| 2027-01-01 | BULLISH | 1,055 (5,105) | - |
 | 2026-12-31 | BEARISH | - | - |
 | 2026-12-30 | BULLISH | -1,019 (4,051) | - |
 | 2026-12-29 | BULLISH | -111 (5,070) | - |
@@ -127,6 +129,16 @@ _Days traded = days the segment had at least one pick. Return on capital = total
 | 2026-09-01 (replay) | BEARISH | - | -2,460 (-2,460) |
 
 ## Daily picks
+
+### 2027-01-01 · market BULLISH
+
+**Stocks**
+
+| Stock | Signal | Entry | Stop | Target | Result | R | P&L ₹ |
+|---|---|---|---|---|---|---|---|
+| EICHERMOT BUY | 10:05 | 8,560.00 | 8,450.00 | 8,780.00 | ✅ YES - reached TARGET at 11:43 | 2.00 | 1,055 |
+
+[full review](output_upstox_personal/2027-01-01/review.md)
 
 ### 2026-12-31 · market BEARISH
 
